@@ -1,0 +1,15 @@
+```python
+import random
+
+options = ["a", "b", "c", "d"]
+answer = random.choice(options)
+
+if answer == "a":
+    print("Option A is the correct answer.")
+elif answer == "b":
+    print("Option B is the correct answer.")
+elif answer == "c":
+    print("Option C is the correct answer.")
+else:
+    print("Option D is the correct answer.")
+```
